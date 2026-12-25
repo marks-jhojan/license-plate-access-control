@@ -1,0 +1,6 @@
+numpy==2.5.5
+opencv-python==5.1.0.95
+openpyxl==3.1.5
+python-dotenv==1.2.3
+# Con GPU NVIDIA, cambia [onnx] por [onnx-gpu].
+fast-alpr[onnx]==0.4.0
